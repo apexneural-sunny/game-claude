@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vison Project — Games</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #1a1a2e;
+      color: #ecf0f1;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #a8dadc;
+      margin-bottom: 12px;
+    }
+
+    .subtitle {
+      color: #0f3460;
+      font-size: 0.95rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 60px;
+    }
+
+    .games {
+      display: flex;
+      gap: 32px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .card {
+      background: #16213e;
+      border: 2px solid #0f3460;
+      border-radius: 12px;
+      padding: 40px 36px;
+      width: 260px;
+      text-align: center;
+      text-decoration: none;
+      color: #ecf0f1;
+      transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+    }
+
+    .card:hover {
+      border-color: #e94560;
+      transform: translateY(-4px);
+      box-shadow: 0 8px 32px rgba(233, 69, 96, 0.2);
+    }
+
+    .card-icon {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    .card-title {
+      font-size: 1.3rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+      color: #a8dadc;
+    }
+
+    .card-desc {
+      font-size: 0.85rem;
+      color: #7a8a9a;
+      line-height: 1.6;
+    }
+
+    .play-btn {
+      display: inline-block;
+      margin-top: 24px;
+      padding: 8px 24px;
+      background: #0f3460;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #ecf0f1;
+      transition: background 0.2s;
+    }
+
+    .card:hover .play-btn {
+      background: #e94560;
+    }
+  </style>
+</head>
+<body>
+  <h1>Vison Project</h1>
+  <p class="subtitle">Game Collection</p>
+
+  <div class="games">
+    <a class="card" href="tictactoe.html">
+      <div class="card-icon">⭕</div>
+      <div class="card-title">Tic Tac Toe</div>
+      <p class="card-desc">Play against an AI with minimax strategy, or challenge a friend in 2-player mode.</p>
+      <span class="play-btn">Play</span>
+    </a>
+
+    <a class="card" href="shooter.html">
+      <div class="card-icon">🎮</div>
+      <div class="card-title">Arena Shooter</div>
+      <p class="card-desc">Top-down wave-based shooter. Survive endless enemy waves in a pixel-art arena.</p>
+      <span class="play-btn">Play</span>
+    </a>
+  </div>
+</body>
+</html>
